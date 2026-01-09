@@ -1,0 +1,10 @@
+{
+  "ping-server": {
+    "command": "node",
+    "args": ["dist/index.js"],
+    "env": {
+      "PING_PROVIDER": "teams",
+      "PING_LOG_LEVEL": "info"
+    }
+  }
+}

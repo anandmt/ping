@@ -1,0 +1,28 @@
+{
+  "name": "aiupto-ping",
+  "description": "The missing interrupt layer between autonomous AI agents and human decision-makers. Allows AI agents to notify, ask questions, and hand control to humans via Microsoft Teams.",
+  "version": "0.1.0",
+  "author": {
+    "name": "AIUpTo",
+    "email": "hello@aiupto.com"
+  },
+  "homepage": "https://ping.aiupto.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aiupto/ping.git"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "ai",
+    "agents",
+    "teams",
+    "interrupt",
+    "human-in-loop",
+    "notification",
+    "decision-making"
+  ],
+  "engines": {
+    "claude-code": ">=1.0.0"
+  }
+}

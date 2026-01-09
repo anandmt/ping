@@ -1,0 +1,26 @@
+{
+  "name": "aiupto-marketplace",
+  "description": "AIUpTo's official plugin marketplace for AI-human collaboration tools",
+  "version": "1.0.0",
+  "owner": {
+    "name": "AIUpTo",
+    "email": "hello@aiupto.com"
+  },
+  "homepage": "https://marketplace.aiupto.com",
+  "plugins": [
+    {
+      "name": "aiupto-ping",
+      "description": "The missing interrupt layer between autonomous AI agents and human decision-makers",
+      "version": "0.1.0",
+      "source": {
+        "type": "github",
+        "repo": "aiupto/ping"
+      },
+      "author": {
+        "name": "AIUpTo"
+      },
+      "tags": ["mcp", "teams", "notifications", "human-in-loop"],
+      "category": "productivity"
+    }
+  ]
+}
